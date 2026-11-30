@@ -1,3 +1,5 @@
+> **Archived — End of Life / Security Notice:** This 2018 Ubuntu 18.04 Docker-in-Docker testbed uses `--privileged` and host Docker socket mounting on EOL images. Archived read-only for historical reference.
+
 # ubuntu-dind : 18.04
 Using container test bed.
 - ubuntu version : 18.04
